@@ -264,5 +264,25 @@
     <itunes:episode>25</itunes:episode>
     <itunes:episodeType>full</itunes:episodeType>
   </item>
+  <item>
+    <title>5.7 Homeowners conditions and loss settlement</title>
+    <description>Duties after a loss, replacement cost and the eighty percent rule, pair or set, appraisal, other insurance, the mortgage clause, and the liability conditions.</description>
+    <enclosure url="https://mehr30.github.io/utah-exam-audio/pc/pc-05-5.7.mp3" length="3367576" type="audio/mpeg"/>
+    <guid isPermaLink="false">pc-05-5.7</guid>
+    <pubDate>Mon, 02 Nov 2026 13:00:00 +0000</pubDate>
+    <itunes:duration>673</itunes:duration>
+    <itunes:episode>26</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+    <title>5.8 Homeowners endorsements, including Utah&#x27;s</title>
+    <description>The property-side and liability-side homeowners endorsements, which gap each one fills, and the Utah special provisions form.</description>
+    <enclosure url="https://mehr30.github.io/utah-exam-audio/pc/pc-05-5.8.mp3" length="3521176" type="audio/mpeg"/>
+    <guid isPermaLink="false">pc-05-5.8</guid>
+    <pubDate>Mon, 02 Nov 2026 14:00:00 +0000</pubDate>
+    <itunes:duration>704</itunes:duration>
+    <itunes:episode>27</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
 </channel>
 </rss>
