@@ -5,8 +5,8 @@
   <link>https://utah-exam-course.vercel.app/</link>
   <atom:link href="https://mehr30.github.io/utah-exam-audio/pc.xml" rel="self" type="application/rss+xml"/>
   <language>en-us</language>
-  <description>Audio lessons and spoken practice questions for the Utah Property and Casualty producer exam (Prometric 17-04). Each lesson pauses after every part so you can answer a quick question before hearing the answer.</description>
-  <itunes:summary>Audio lessons and spoken practice questions for the Utah Property and Casualty producer exam (Prometric 17-04). Each lesson pauses after every part so you can answer a quick question before hearing the answer.</itunes:summary>
+  <description>Short two-voice lessons for the Utah Property and Casualty producer exam (Prometric 17-04), one per outline topic, built for listening: questions first, stories and exam traps, and pauses to answer out loud. Plus spoken practice questions for every section.</description>
+  <itunes:summary>Short two-voice lessons for the Utah Property and Casualty producer exam (Prometric 17-04), one per outline topic, built for listening: questions first, stories and exam traps, and pauses to answer out loud. Plus spoken practice questions for every section.</itunes:summary>
   <itunes:author>Utah Exam Course</itunes:author>
   <itunes:image href="https://mehr30.github.io/utah-exam-audio/cover-pc.jpg"/>
   <image><url>https://mehr30.github.io/utah-exam-audio/cover-pc.jpg</url><title>Utah P&amp;C Exam Audio Course</title><link>https://utah-exam-course.vercel.app/</link></image>
@@ -15,23 +15,43 @@
   <itunes:type>serial</itunes:type>
   <itunes:block>Yes</itunes:block>
   <item>
-    <title>Start here: how to study with this audio</title>
+    <title>Start here: how this audio course works</title>
     <description>Two minutes on getting the most out of the Utah Property and Casualty audio course.</description>
-    <enclosure url="https://mehr30.github.io/utah-exam-audio/pc/pc-00-start.mp3" length="330250" type="audio/mpeg"/>
+    <enclosure url="https://mehr30.github.io/utah-exam-audio/pc/pc-00-start.mp3" length="336249" type="audio/mpeg"/>
     <guid isPermaLink="false">pc-00-start</guid>
     <pubDate>Sun, 01 Nov 2026 12:00:00 +0000</pubDate>
-    <itunes:duration>66</itunes:duration>
+    <itunes:duration>67</itunes:duration>
     <itunes:episode>1</itunes:episode>
     <itunes:episodeType>full</itunes:episodeType>
   </item>
   <item>
-    <title>2.0 General Insurance: lesson</title>
-    <description>18 short parts with a quick question after each. 10% of the exam.</description>
-    <enclosure url="https://mehr30.github.io/utah-exam-audio/pc/pc-02-lesson.mp3" length="15149759" type="audio/mpeg"/>
-    <guid isPermaLink="false">pc-02-lesson</guid>
-    <pubDate>Sun, 01 Nov 2026 13:00:00 +0000</pubDate>
-    <itunes:duration>3030</itunes:duration>
-    <itunes:episode>2</itunes:episode>
+    <title>2.0 General Insurance: practice questions</title>
+    <description>All 30 practice questions for this section, with answers explained.</description>
+    <enclosure url="https://mehr30.github.io/utah-exam-audio/pc/pc-02-questions.mp3" length="8173811" type="audio/mpeg"/>
+    <guid isPermaLink="false">pc-02-questions</guid>
+    <pubDate>Sun, 01 Nov 2026 17:00:00 +0000</pubDate>
+    <itunes:duration>1635</itunes:duration>
+    <itunes:episode>6</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+    <title>3.0 Property &amp; Casualty Basics: practice questions</title>
+    <description>All 28 practice questions for this section, with answers explained.</description>
+    <enclosure url="https://mehr30.github.io/utah-exam-audio/pc/pc-03-questions.mp3" length="9108140" type="audio/mpeg"/>
+    <guid isPermaLink="false">pc-03-questions</guid>
+    <pubDate>Sun, 01 Nov 2026 22:00:00 +0000</pubDate>
+    <itunes:duration>1821</itunes:duration>
+    <itunes:episode>11</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+    <title>4.0 Dwelling Policy: practice questions</title>
+    <description>All 10 practice questions for this section, with answers explained.</description>
+    <enclosure url="https://mehr30.github.io/utah-exam-audio/pc/pc-04-questions.mp3" length="2864649" type="audio/mpeg"/>
+    <guid isPermaLink="false">pc-04-questions</guid>
+    <pubDate>Mon, 02 Nov 2026 06:00:00 +0000</pubDate>
+    <itunes:duration>573</itunes:duration>
+    <itunes:episode>19</itunes:episode>
     <itunes:episodeType>full</itunes:episodeType>
   </item>
 </channel>
