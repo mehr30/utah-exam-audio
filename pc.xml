@@ -444,5 +444,35 @@
     <itunes:episode>43</itunes:episode>
     <itunes:episodeType>full</itunes:episodeType>
   </item>
+  <item>
+    <title>7.0 Commercial Package Policy: practice questions</title>
+    <description>All 28 practice questions for this section, with answers explained.</description>
+    <enclosure url="https://mehr30.github.io/utah-exam-audio/pc/pc-07-questions.mp3" length="7678340" type="audio/mpeg"/>
+    <guid isPermaLink="false">pc-07-questions</guid>
+    <pubDate>Tue, 03 Nov 2026 07:00:00 +0000</pubDate>
+    <itunes:duration>1536</itunes:duration>
+    <itunes:episode>44</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+    <title>8.1 The businessowners policy: who fits</title>
+    <description>What a businessowners policy is, its three sections, the size limits, what it can never include, and which businesses are not eligible.</description>
+    <enclosure url="https://mehr30.github.io/utah-exam-audio/pc/pc-08-8.1.mp3" length="2354050" type="audio/mpeg"/>
+    <guid isPermaLink="false">pc-08-8.1</guid>
+    <pubDate>Tue, 03 Nov 2026 08:00:00 +0000</pubDate>
+    <itunes:duration>471</itunes:duration>
+    <itunes:episode>45</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+    <title>8.2 Businessowners property: what&#x27;s built in</title>
+    <description>B-O-P Section One: open-perils coverage at replacement cost with no coinsurance, the automatic seasonal increase, built-in business income, the optional coverages, and the big exclusions.</description>
+    <enclosure url="https://mehr30.github.io/utah-exam-audio/pc/pc-08-8.2.mp3" length="3811575" type="audio/mpeg"/>
+    <guid isPermaLink="false">pc-08-8.2</guid>
+    <pubDate>Tue, 03 Nov 2026 09:00:00 +0000</pubDate>
+    <itunes:duration>762</itunes:duration>
+    <itunes:episode>46</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
 </channel>
 </rss>
