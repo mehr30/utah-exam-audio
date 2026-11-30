@@ -304,5 +304,15 @@
     <itunes:episode>29</itunes:episode>
     <itunes:episodeType>full</itunes:episodeType>
   </item>
+  <item>
+    <title>6.2 The personal auto policy, Parts A through F</title>
+    <description>The six parts of the P-A-P, key definitions, newly bought cars, liability, medical payments, uninsured motorists, damage to your auto, duties, general provisions and endorsements.</description>
+    <enclosure url="https://mehr30.github.io/utah-exam-audio/pc/pc-06-6.2.mp3" length="5722698" type="audio/mpeg"/>
+    <guid isPermaLink="false">pc-06-6.2</guid>
+    <pubDate>Mon, 02 Nov 2026 17:00:00 +0000</pubDate>
+    <itunes:duration>1144</itunes:duration>
+    <itunes:episode>30</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
 </channel>
 </rss>
