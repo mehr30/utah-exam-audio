@@ -75,6 +75,26 @@
     <itunes:episodeType>full</itunes:episodeType>
   </item>
   <item>
+    <title>3.1 Insurance basics: interest, risk, fault and value</title>
+    <description>Insurable interest, underwriting ratios and rates, hazards, negligence and damages, types of coverage, construction classes, and the ways to value a loss.</description>
+    <enclosure url="https://mehr30.github.io/utah-exam-audio/pc/pc-03-3.1.mp3" length="5184383" type="audio/mpeg"/>
+    <guid isPermaLink="false">pc-03-3.1</guid>
+    <pubDate>Sun, 01 Nov 2026 18:00:00 +0000</pubDate>
+    <itunes:duration>1037</itunes:duration>
+    <itunes:episode>7</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+    <title>3.2 How a policy is built</title>
+    <description>The parts of every policy, from declarations to endorsements, why defense costs sit on top of the limit, and why an endorsement beats the base form.</description>
+    <enclosure url="https://mehr30.github.io/utah-exam-audio/pc/pc-03-3.2.mp3" length="2495395" type="audio/mpeg"/>
+    <guid isPermaLink="false">pc-03-3.2</guid>
+    <pubDate>Sun, 01 Nov 2026 19:00:00 +0000</pubDate>
+    <itunes:duration>499</itunes:duration>
+    <itunes:episode>8</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
     <title>3.0 Property &amp; Casualty Basics: practice questions</title>
     <description>All 28 practice questions for this section, with answers explained.</description>
     <enclosure url="https://mehr30.github.io/utah-exam-audio/pc/pc-03-questions.mp3" length="9108140" type="audio/mpeg"/>
