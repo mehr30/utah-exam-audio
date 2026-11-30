@@ -384,5 +384,25 @@
     <itunes:episode>37</itunes:episode>
     <itunes:episodeType>full</itunes:episodeType>
   </item>
+  <item>
+    <title>7.2 Commercial general liability, start to finish</title>
+    <description>The C-G-L&#x27;s three coverages, the two hazards, supplementary payments, the six limits, who is an insured, and occurrence versus claims-made with its tails.</description>
+    <enclosure url="https://mehr30.github.io/utah-exam-audio/pc/pc-07-7.2.mp3" length="5448140" type="audio/mpeg"/>
+    <guid isPermaLink="false">pc-07-7.2</guid>
+    <pubDate>Tue, 03 Nov 2026 01:00:00 +0000</pubDate>
+    <itunes:duration>1089</itunes:duration>
+    <itunes:episode>38</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+    <title>7.3 Commercial property: buildings, contents and math</title>
+    <description>The building and personal property form, its built-in extras, vacancy, coinsurance, the three causes of loss forms, business income time rules, and key endorsements.</description>
+    <enclosure url="https://mehr30.github.io/utah-exam-audio/pc/pc-07-7.3.mp3" length="4958424" type="audio/mpeg"/>
+    <guid isPermaLink="false">pc-07-7.3</guid>
+    <pubDate>Tue, 03 Nov 2026 02:00:00 +0000</pubDate>
+    <itunes:duration>992</itunes:duration>
+    <itunes:episode>39</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
 </channel>
 </rss>
