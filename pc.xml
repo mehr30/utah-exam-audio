@@ -644,5 +644,15 @@
     <itunes:episode>63</itunes:episode>
     <itunes:episodeType>full</itunes:episodeType>
   </item>
+  <item>
+    <title>10.0 Other Coverages &amp; Options: practice questions</title>
+    <description>All 20 practice questions for this section, with answers explained.</description>
+    <enclosure url="https://mehr30.github.io/utah-exam-audio/pc/pc-10-questions.mp3" length="5823141" type="audio/mpeg"/>
+    <guid isPermaLink="false">pc-10-questions</guid>
+    <pubDate>Wed, 04 Nov 2026 03:00:00 +0000</pubDate>
+    <itunes:duration>1164</itunes:duration>
+    <itunes:episode>64</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
 </channel>
 </rss>
