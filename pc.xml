@@ -24,5 +24,15 @@
     <itunes:episode>1</itunes:episode>
     <itunes:episodeType>full</itunes:episodeType>
   </item>
+  <item>
+    <title>2.0 General Insurance: lesson</title>
+    <description>18 short parts with a quick question after each. 10% of the exam.</description>
+    <enclosure url="https://mehr30.github.io/utah-exam-audio/pc/pc-02-lesson.mp3" length="15149759" type="audio/mpeg"/>
+    <guid isPermaLink="false">pc-02-lesson</guid>
+    <pubDate>Sun, 01 Nov 2026 13:00:00 +0000</pubDate>
+    <itunes:duration>3030</itunes:duration>
+    <itunes:episode>2</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
 </channel>
 </rss>
