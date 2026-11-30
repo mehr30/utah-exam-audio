@@ -284,5 +284,25 @@
     <itunes:episode>27</itunes:episode>
     <itunes:episodeType>full</itunes:episodeType>
   </item>
+  <item>
+    <title>5.0 Homeowners Policy: practice questions</title>
+    <description>All 28 practice questions for this section, with answers explained.</description>
+    <enclosure url="https://mehr30.github.io/utah-exam-audio/pc/pc-05-questions.mp3" length="7864932" type="audio/mpeg"/>
+    <guid isPermaLink="false">pc-05-questions</guid>
+    <pubDate>Mon, 02 Nov 2026 15:00:00 +0000</pubDate>
+    <itunes:duration>1573</itunes:duration>
+    <itunes:episode>28</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+    <title>6.1 Utah auto law: limits, PIP, UM and more</title>
+    <description>Utah&#x27;s no-fault system, the four required coverages, security rules, minimum limits, PIP benefits, the tort threshold, U-M, U-I-M and U-M-P-D, the assigned risk plan, and crash parts.</description>
+    <enclosure url="https://mehr30.github.io/utah-exam-audio/pc/pc-06-6.1.mp3" length="5914814" type="audio/mpeg"/>
+    <guid isPermaLink="false">pc-06-6.1</guid>
+    <pubDate>Mon, 02 Nov 2026 16:00:00 +0000</pubDate>
+    <itunes:duration>1183</itunes:duration>
+    <itunes:episode>29</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
 </channel>
 </rss>
