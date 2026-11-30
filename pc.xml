@@ -544,5 +544,25 @@
     <itunes:episode>53</itunes:episode>
     <itunes:episodeType>full</itunes:episodeType>
   </item>
+  <item>
+    <title>9.4 Where Utah employers get comp: WCF and self-insuring</title>
+    <description>How Utah&#x27;s Workers&#x27; Compensation Fund became WCF Mutual, the role of private insurers, and what it takes for an employer to self-insure.</description>
+    <enclosure url="https://mehr30.github.io/utah-exam-audio/pc/pc-09-9.4.mp3" length="2627427" type="audio/mpeg"/>
+    <guid isPermaLink="false">pc-09-9.4</guid>
+    <pubDate>Tue, 03 Nov 2026 17:00:00 +0000</pubDate>
+    <itunes:duration>525</itunes:duration>
+    <itunes:episode>54</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+    <title>9.5 The rating organization: who builds the yardstick</title>
+    <description>What a workers comp rating organization like NCCI does, what it does not do, and who pays claims and approves self-insurers instead.</description>
+    <enclosure url="https://mehr30.github.io/utah-exam-audio/pc/pc-09-9.5.mp3" length="2131464" type="audio/mpeg"/>
+    <guid isPermaLink="false">pc-09-9.5</guid>
+    <pubDate>Tue, 03 Nov 2026 18:00:00 +0000</pubDate>
+    <itunes:duration>426</itunes:duration>
+    <itunes:episode>55</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
 </channel>
 </rss>
