@@ -514,5 +514,15 @@
     <itunes:episode>50</itunes:episode>
     <itunes:episodeType>full</itunes:episodeType>
   </item>
+  <item>
+    <title>9.1 Utah workers comp law: who, what and how much</title>
+    <description>The comp trade, Utah&#x27;s compulsory and competitive system, exclusive remedy, who must be covered, which injuries count, the benefit caps, death benefits and Utah&#x27;s two state funds.</description>
+    <enclosure url="https://mehr30.github.io/utah-exam-audio/pc/pc-09-9.1.mp3" length="5965340" type="audio/mpeg"/>
+    <guid isPermaLink="false">pc-09-9.1</guid>
+    <pubDate>Tue, 03 Nov 2026 14:00:00 +0000</pubDate>
+    <itunes:duration>1193</itunes:duration>
+    <itunes:episode>51</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
 </channel>
 </rss>
