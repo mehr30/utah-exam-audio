@@ -564,5 +564,15 @@
     <itunes:episode>55</itunes:episode>
     <itunes:episodeType>full</itunes:episodeType>
   </item>
+  <item>
+    <title>9.0 Workers Compensation: practice questions</title>
+    <description>All 26 practice questions for this section, with answers explained.</description>
+    <enclosure url="https://mehr30.github.io/utah-exam-audio/pc/pc-09-questions.mp3" length="8586615" type="audio/mpeg"/>
+    <guid isPermaLink="false">pc-09-questions</guid>
+    <pubDate>Tue, 03 Nov 2026 19:00:00 +0000</pubDate>
+    <itunes:duration>1717</itunes:duration>
+    <itunes:episode>56</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
 </channel>
 </rss>
