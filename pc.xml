@@ -404,5 +404,45 @@
     <itunes:episode>39</itunes:episode>
     <itunes:episodeType>full</itunes:episodeType>
   </item>
+  <item>
+    <title>7.4 Commercial crime: burglary, robbery and theft</title>
+    <description>The crime definitions the exam tests, discovery versus loss sustained forms, the insuring agreements, and the key exclusions and endorsements.</description>
+    <enclosure url="https://mehr30.github.io/utah-exam-audio/pc/pc-07-7.4.mp3" length="3573500" type="audio/mpeg"/>
+    <guid isPermaLink="false">pc-07-7.4</guid>
+    <pubDate>Tue, 03 Nov 2026 03:00:00 +0000</pubDate>
+    <itunes:duration>715</itunes:duration>
+    <itunes:episode>40</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+    <title>7.5 Inland marine: coverage for things that move</title>
+    <description>The Nationwide Marine Definition, the inland marine conditions and two-year suit deadline, filed versus nonfiled classes, and the main inland marine forms.</description>
+    <enclosure url="https://mehr30.github.io/utah-exam-audio/pc/pc-07-7.5.mp3" length="2874739" type="audio/mpeg"/>
+    <guid isPermaLink="false">pc-07-7.5</guid>
+    <pubDate>Tue, 03 Nov 2026 04:00:00 +0000</pubDate>
+    <itunes:duration>575</itunes:duration>
+    <itunes:episode>41</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+    <title>7.6 Equipment breakdown: boilers and machines</title>
+    <description>The gap equipment breakdown fills, what counts as a breakdown, the coverages it can include, actual cash value for old equipment, and immediate suspension.</description>
+    <enclosure url="https://mehr30.github.io/utah-exam-audio/pc/pc-07-7.6.mp3" length="2649256" type="audio/mpeg"/>
+    <guid isPermaLink="false">pc-07-7.6</guid>
+    <pubDate>Tue, 03 Nov 2026 05:00:00 +0000</pubDate>
+    <itunes:duration>530</itunes:duration>
+    <itunes:episode>42</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+    <title>7.7 Farm coverage: the letters A through J</title>
+    <description>How the farm policy covers the farmhouse, the farm business and farm liability, from Coverage A dwellings to Coverage J medical payments.</description>
+    <enclosure url="https://mehr30.github.io/utah-exam-audio/pc/pc-07-7.7.mp3" length="2376613" type="audio/mpeg"/>
+    <guid isPermaLink="false">pc-07-7.7</guid>
+    <pubDate>Tue, 03 Nov 2026 06:00:00 +0000</pubDate>
+    <itunes:duration>475</itunes:duration>
+    <itunes:episode>43</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
 </channel>
 </rss>
