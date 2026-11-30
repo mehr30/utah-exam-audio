@@ -214,5 +214,25 @@
     <itunes:episode>20</itunes:episode>
     <itunes:episodeType>full</itunes:episodeType>
   </item>
+  <item>
+    <title>5.2 Who is insured, where, and what&#x27;s a business</title>
+    <description>The homeowners definitions the exam tests: insureds, residence premises, insured location, bodily injury, property damage, occurrence and business.</description>
+    <enclosure url="https://mehr30.github.io/utah-exam-audio/pc/pc-05-5.2.mp3" length="3662539" type="audio/mpeg"/>
+    <guid isPermaLink="false">pc-05-5.2</guid>
+    <pubDate>Mon, 02 Nov 2026 08:00:00 +0000</pubDate>
+    <itunes:duration>732</itunes:duration>
+    <itunes:episode>21</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+    <title>5.3 Coverages A through D, special limits and extras</title>
+    <description>Section One property coverages: the dwelling, other structures, personal property and loss of use, the special limits, and the additional coverages.</description>
+    <enclosure url="https://mehr30.github.io/utah-exam-audio/pc/pc-05-5.3.mp3" length="4694183" type="audio/mpeg"/>
+    <guid isPermaLink="false">pc-05-5.3</guid>
+    <pubDate>Mon, 02 Nov 2026 09:00:00 +0000</pubDate>
+    <itunes:duration>939</itunes:duration>
+    <itunes:episode>22</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
 </channel>
 </rss>
