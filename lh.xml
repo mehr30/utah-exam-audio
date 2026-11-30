@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Utah Life &amp; Health Exam Audio Course</title>
+  <link>https://utah-exam-course.vercel.app/</link>
+  <atom:link href="https://mehr30.github.io/utah-exam-audio/lh.xml" rel="self" type="application/rss+xml"/>
+  <language>en-us</language>
+  <description>Audio lessons and spoken practice questions for the Utah Life, Accident and Health producer exam (Prometric 17-03). Each lesson pauses after every part so you can answer a quick question before hearing the answer.</description>
+  <itunes:summary>Audio lessons and spoken practice questions for the Utah Life, Accident and Health producer exam (Prometric 17-03). Each lesson pauses after every part so you can answer a quick question before hearing the answer.</itunes:summary>
+  <itunes:author>Utah Exam Course</itunes:author>
+  <itunes:image href="https://mehr30.github.io/utah-exam-audio/cover-lh.jpg"/>
+  <image><url>https://mehr30.github.io/utah-exam-audio/cover-lh.jpg</url><title>Utah Life &amp; Health Exam Audio Course</title><link>https://utah-exam-course.vercel.app/</link></image>
+  <itunes:category text="Education"/>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:type>serial</itunes:type>
+  <itunes:block>Yes</itunes:block>
+
+</channel>
+</rss>

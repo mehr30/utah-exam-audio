@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Utah P&amp;C Exam Audio Course</title>
+  <link>https://utah-exam-course.vercel.app/</link>
+  <atom:link href="https://mehr30.github.io/utah-exam-audio/pc.xml" rel="self" type="application/rss+xml"/>
+  <language>en-us</language>
+  <description>Audio lessons and spoken practice questions for the Utah Property and Casualty producer exam (Prometric 17-04). Each lesson pauses after every part so you can answer a quick question before hearing the answer.</description>
+  <itunes:summary>Audio lessons and spoken practice questions for the Utah Property and Casualty producer exam (Prometric 17-04). Each lesson pauses after every part so you can answer a quick question before hearing the answer.</itunes:summary>
+  <itunes:author>Utah Exam Course</itunes:author>
+  <itunes:image href="https://mehr30.github.io/utah-exam-audio/cover-pc.jpg"/>
+  <image><url>https://mehr30.github.io/utah-exam-audio/cover-pc.jpg</url><title>Utah P&amp;C Exam Audio Course</title><link>https://utah-exam-course.vercel.app/</link></image>
+  <itunes:category text="Education"/>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:type>serial</itunes:type>
+  <itunes:block>Yes</itunes:block>
+  <item>
+    <title>Start here: how to study with this audio</title>
+    <description>Two minutes on getting the most out of the Utah Property and Casualty audio course.</description>
+    <enclosure url="https://mehr30.github.io/utah-exam-audio/pc/pc-00-start.mp3" length="330250" type="audio/mpeg"/>
+    <guid isPermaLink="false">pc-00-start</guid>
+    <pubDate>Sun, 01 Nov 2026 12:00:00 +0000</pubDate>
+    <itunes:duration>66</itunes:duration>
+    <itunes:episode>1</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
+</channel>
+</rss>
