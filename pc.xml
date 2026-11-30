@@ -314,5 +314,25 @@
     <itunes:episode>30</itunes:episode>
     <itunes:episodeType>full</itunes:episodeType>
   </item>
+  <item>
+    <title>6.3 Commercial auto: forms, symbols and endorsements</title>
+    <description>The commercial auto forms, covered auto symbols, business auto liability, garagekeepers, physical damage, mobile equipment, endorsements and the M-C-S ninety.</description>
+    <enclosure url="https://mehr30.github.io/utah-exam-audio/pc/pc-06-6.3.mp3" length="5570183" type="audio/mpeg"/>
+    <guid isPermaLink="false">pc-06-6.3</guid>
+    <pubDate>Mon, 02 Nov 2026 18:00:00 +0000</pubDate>
+    <itunes:duration>1114</itunes:duration>
+    <itunes:episode>31</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+    <title>6.0 Auto Insurance: practice questions</title>
+    <description>All 34 practice questions for this section, with answers explained.</description>
+    <enclosure url="https://mehr30.github.io/utah-exam-audio/pc/pc-06-questions.mp3" length="9915249" type="audio/mpeg"/>
+    <guid isPermaLink="false">pc-06-questions</guid>
+    <pubDate>Mon, 02 Nov 2026 19:00:00 +0000</pubDate>
+    <itunes:duration>1983</itunes:duration>
+    <itunes:episode>32</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
 </channel>
 </rss>
