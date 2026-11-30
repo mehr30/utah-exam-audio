@@ -334,5 +334,25 @@
     <itunes:episode>32</itunes:episode>
     <itunes:episodeType>full</itunes:episodeType>
   </item>
+  <item>
+    <title>1.1 Utah licensing: getting it, keeping it, losing it</title>
+    <description>Who needs which Utah license, how to get and renew one, continuing education, reinstatement, reporting duties and the commissioner&#x27;s penalties.</description>
+    <enclosure url="https://mehr30.github.io/utah-exam-audio/pc/pc-01-1.1.mp3" length="5088504" type="audio/mpeg"/>
+    <guid isPermaLink="false">pc-01-1.1</guid>
+    <pubDate>Mon, 02 Nov 2026 20:00:00 +0000</pubDate>
+    <itunes:duration>1018</itunes:duration>
+    <itunes:episode>33</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+    <title>1.2 How Utah polices insurers and producers</title>
+    <description>The commissioner&#x27;s powers, rate and form filing, the fifteen- and thirty-day deadlines, premium trust rules, controlled business, unfair marketing, gift limits, fraud and unauthorized insurers.</description>
+    <enclosure url="https://mehr30.github.io/utah-exam-audio/pc/pc-01-1.2.mp3" length="5732774" type="audio/mpeg"/>
+    <guid isPermaLink="false">pc-01-1.2</guid>
+    <pubDate>Mon, 02 Nov 2026 21:00:00 +0000</pubDate>
+    <itunes:duration>1146</itunes:duration>
+    <itunes:episode>34</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
 </channel>
 </rss>
