@@ -175,13 +175,43 @@
     <itunes:episodeType>full</itunes:episodeType>
   </item>
   <item>
+    <title>4.6 Four dwelling endorsements, including Utah&#x27;s</title>
+    <description>Utah&#x27;s special provisions form, the automatic increase inflation guard, broad theft coverage for owner-occupants, and the dwelling under construction form.</description>
+    <enclosure url="https://mehr30.github.io/utah-exam-audio/pc/pc-04-4.6.mp3" length="2449459" type="audio/mpeg"/>
+    <guid isPermaLink="false">pc-04-4.6</guid>
+    <pubDate>Mon, 02 Nov 2026 04:00:00 +0000</pubDate>
+    <itunes:duration>490</itunes:duration>
+    <itunes:episode>17</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+    <title>4.7 Adding liability: the personal liability supplement</title>
+    <description>How a dwelling policy gets liability coverage, Coverage L versus Coverage M, the exclusions it borrows from homeowners, and why Coverage E is not liability.</description>
+    <enclosure url="https://mehr30.github.io/utah-exam-audio/pc/pc-04-4.7.mp3" length="2201786" type="audio/mpeg"/>
+    <guid isPermaLink="false">pc-04-4.7</guid>
+    <pubDate>Mon, 02 Nov 2026 05:00:00 +0000</pubDate>
+    <itunes:duration>440</itunes:duration>
+    <itunes:episode>18</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
     <title>4.0 Dwelling Policy: practice questions</title>
     <description>All 10 practice questions for this section, with answers explained.</description>
-    <enclosure url="https://mehr30.github.io/utah-exam-audio/pc/pc-04-questions.mp3" length="2864649" type="audio/mpeg"/>
+    <enclosure url="https://mehr30.github.io/utah-exam-audio/pc/pc-04-questions.mp3" length="2880850" type="audio/mpeg"/>
     <guid isPermaLink="false">pc-04-questions</guid>
     <pubDate>Mon, 02 Nov 2026 06:00:00 +0000</pubDate>
-    <itunes:duration>573</itunes:duration>
+    <itunes:duration>576</itunes:duration>
     <itunes:episode>19</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+    <title>5.1 The six homeowners forms and the named perils</title>
+    <description>The two sections of a homeowners policy, open peril versus named perils, the six H-O forms, and the sixteen broad named perils.</description>
+    <enclosure url="https://mehr30.github.io/utah-exam-audio/pc/pc-05-5.1.mp3" length="3562460" type="audio/mpeg"/>
+    <guid isPermaLink="false">pc-05-5.1</guid>
+    <pubDate>Mon, 02 Nov 2026 07:00:00 +0000</pubDate>
+    <itunes:duration>712</itunes:duration>
+    <itunes:episode>20</itunes:episode>
     <itunes:episodeType>full</itunes:episodeType>
   </item>
 </channel>
