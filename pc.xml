@@ -474,5 +474,35 @@
     <itunes:episode>46</itunes:episode>
     <itunes:episodeType>full</itunes:episodeType>
   </item>
+  <item>
+    <title>8.3 Businessowners liability and its limits</title>
+    <description>B-O-P Section Two: business liability, five-thousand-dollar no-fault medical expenses, one limit that drives two doubled aggregates, the professional services exclusion, and who is an insured.</description>
+    <enclosure url="https://mehr30.github.io/utah-exam-audio/pc/pc-08-8.3.mp3" length="2926214" type="audio/mpeg"/>
+    <guid isPermaLink="false">pc-08-8.3</guid>
+    <pubDate>Tue, 03 Nov 2026 10:00:00 +0000</pubDate>
+    <itunes:duration>585</itunes:duration>
+    <itunes:episode>47</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+    <title>8.4 Businessowners common policy conditions</title>
+    <description>B-O-P Section Three: the conditions that apply to the whole policy, how they compare with a package policy, the first named insured, and liberalization.</description>
+    <enclosure url="https://mehr30.github.io/utah-exam-audio/pc/pc-08-8.4.mp3" length="2253374" type="audio/mpeg"/>
+    <guid isPermaLink="false">pc-08-8.4</guid>
+    <pubDate>Tue, 03 Nov 2026 11:00:00 +0000</pubDate>
+    <itunes:duration>451</itunes:duration>
+    <itunes:episode>48</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+    <title>8.5 Businessowners endorsements: autos, sprinklers, power</title>
+    <description>Four B-O-P endorsements: hired and non-owned auto liability, protective safeguards, and the two utility services forms for direct damage and lost income.</description>
+    <enclosure url="https://mehr30.github.io/utah-exam-audio/pc/pc-08-8.5.mp3" length="2679388" type="audio/mpeg"/>
+    <guid isPermaLink="false">pc-08-8.5</guid>
+    <pubDate>Tue, 03 Nov 2026 12:00:00 +0000</pubDate>
+    <itunes:duration>536</itunes:duration>
+    <itunes:episode>49</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
 </channel>
 </rss>
