@@ -524,5 +524,25 @@
     <itunes:episode>51</itunes:episode>
     <itunes:episodeType>full</itunes:episodeType>
   </item>
+  <item>
+    <title>9.2 The workers comp policy, part by part</title>
+    <description>The Information Page and General Section, Parts One through Six of the standard workers compensation and employers liability policy, and the four endorsements the exam tests.</description>
+    <enclosure url="https://mehr30.github.io/utah-exam-audio/pc/pc-09-9.2.mp3" length="4480812" type="audio/mpeg"/>
+    <guid isPermaLink="false">pc-09-9.2</guid>
+    <pubDate>Tue, 03 Nov 2026 15:00:00 +0000</pubDate>
+    <itunes:duration>896</itunes:duration>
+    <itunes:episode>52</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+    <title>9.3 Pricing comp: class, rate, payroll and the mod</title>
+    <description>How workers comp premium is built from class, rate and payroll, then adjusted by the experience mod, the premium discount and the final audit.</description>
+    <enclosure url="https://mehr30.github.io/utah-exam-audio/pc/pc-09-9.3.mp3" length="2841381" type="audio/mpeg"/>
+    <guid isPermaLink="false">pc-09-9.3</guid>
+    <pubDate>Tue, 03 Nov 2026 16:00:00 +0000</pubDate>
+    <itunes:duration>568</itunes:duration>
+    <itunes:episode>53</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
 </channel>
 </rss>
