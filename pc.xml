@@ -354,5 +354,35 @@
     <itunes:episode>34</itunes:episode>
     <itunes:episodeType>full</itunes:episodeType>
   </item>
+  <item>
+    <title>1.3 The federal laws on a Utah exam</title>
+    <description>Credit reports under the Fair Credit Reporting Act, the federal insurance crime law, Gramm-Leach-Bliley privacy, flood insurance, terrorism coverage and the trucker&#x27;s M-C-S ninety.</description>
+    <enclosure url="https://mehr30.github.io/utah-exam-audio/pc/pc-01-1.3.mp3" length="5041206" type="audio/mpeg"/>
+    <guid isPermaLink="false">pc-01-1.3</guid>
+    <pubDate>Mon, 02 Nov 2026 22:00:00 +0000</pubDate>
+    <itunes:duration>1008</itunes:duration>
+    <itunes:episode>35</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+    <title>1.0 Insurance Regulation: practice questions</title>
+    <description>All 30 practice questions for this section, with answers explained.</description>
+    <enclosure url="https://mehr30.github.io/utah-exam-audio/pc/pc-01-questions.mp3" length="9680535" type="audio/mpeg"/>
+    <guid isPermaLink="false">pc-01-questions</guid>
+    <pubDate>Mon, 02 Nov 2026 23:00:00 +0000</pubDate>
+    <itunes:duration>1936</itunes:duration>
+    <itunes:episode>36</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+    <title>7.1 The four blocks of a commercial policy</title>
+    <description>How every I-S-O commercial policy is built, package versus monoline, the six common conditions, and the powers of the first named insured.</description>
+    <enclosure url="https://mehr30.github.io/utah-exam-audio/pc/pc-07-7.1.mp3" length="2820013" type="audio/mpeg"/>
+    <guid isPermaLink="false">pc-07-7.1</guid>
+    <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
+    <itunes:duration>564</itunes:duration>
+    <itunes:episode>37</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
 </channel>
 </rss>
