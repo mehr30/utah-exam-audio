@@ -654,5 +654,15 @@
     <itunes:episode>64</itunes:episode>
     <itunes:episodeType>full</itunes:episodeType>
   </item>
+  <item>
+    <title>Utah law drill</title>
+    <description>62 questions on Utah-specific rules, from every section.</description>
+    <enclosure url="https://mehr30.github.io/utah-exam-audio/pc/pc-90-utah.mp3" length="19923825" type="audio/mpeg"/>
+    <guid isPermaLink="false">pc-90-utah</guid>
+    <pubDate>Wed, 04 Nov 2026 04:00:00 +0000</pubDate>
+    <itunes:duration>3985</itunes:duration>
+    <itunes:episode>65</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
 </channel>
 </rss>
