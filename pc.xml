@@ -574,5 +574,45 @@
     <itunes:episode>56</itunes:episode>
     <itunes:episodeType>full</itunes:episodeType>
   </item>
+  <item>
+    <title>10.1 Umbrella vs excess: the layer on top</title>
+    <description>How umbrella and excess liability differ, the self-insured retention, exhausted aggregates, keeping underlying insurance in force, and personal versus commercial umbrellas.</description>
+    <enclosure url="https://mehr30.github.io/utah-exam-audio/pc/pc-10-10.1.mp3" length="2994492" type="audio/mpeg"/>
+    <guid isPermaLink="false">pc-10-10.1</guid>
+    <pubDate>Tue, 03 Nov 2026 20:00:00 +0000</pubDate>
+    <itunes:duration>599</itunes:duration>
+    <itunes:episode>57</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+    <title>10.2 Specialty liability: what the CGL leaves out</title>
+    <description>Malpractice versus E and O, D and O&#x27;s three sides, fiduciary liability versus the ERISA bond, liquor liability and dram shop laws, and employment practices coverage.</description>
+    <enclosure url="https://mehr30.github.io/utah-exam-audio/pc/pc-10-10.2.mp3" length="3225380" type="audio/mpeg"/>
+    <guid isPermaLink="false">pc-10-10.2</guid>
+    <pubDate>Tue, 03 Nov 2026 21:00:00 +0000</pubDate>
+    <itunes:duration>645</itunes:duration>
+    <itunes:episode>58</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+    <title>10.3 Surplus lines: when the normal market says no</title>
+    <description>Admitted versus nonadmitted insurers, what surplus lines is, who may place it, the required notice, who pays the premium tax, and the federal home-state rule.</description>
+    <enclosure url="https://mehr30.github.io/utah-exam-audio/pc/pc-10-10.3.mp3" length="2516061" type="audio/mpeg"/>
+    <guid isPermaLink="false">pc-10-10.3</guid>
+    <pubDate>Tue, 03 Nov 2026 22:00:00 +0000</pubDate>
+    <itunes:duration>503</itunes:duration>
+    <itunes:episode>59</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+    <title>10.4 Surety bonds: a promise with three parties</title>
+    <description>The principal, obligee and surety, how surety differs from insurance, the four contract bonds, license and permit bonds, and judicial bonds, including the fidelity versus fiduciary trap.</description>
+    <enclosure url="https://mehr30.github.io/utah-exam-audio/pc/pc-10-10.4.mp3" length="2662218" type="audio/mpeg"/>
+    <guid isPermaLink="false">pc-10-10.4</guid>
+    <pubDate>Tue, 03 Nov 2026 23:00:00 +0000</pubDate>
+    <itunes:duration>532</itunes:duration>
+    <itunes:episode>60</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
 </channel>
 </rss>
