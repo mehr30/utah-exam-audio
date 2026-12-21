@@ -224,5 +224,55 @@
     <itunes:episode>21</itunes:episode>
     <itunes:episodeType>full</itunes:episodeType>
   </item>
+  <item>
+    <title>4.0 Life Insurance Policies: practice questions</title>
+    <description>All 16 practice questions for this section, with answers explained.</description>
+    <enclosure url="https://mehr30.github.io/utah-exam-audio/lh/lh-04-questions.mp3" length="3820468" type="audio/mpeg"/>
+    <guid isPermaLink="false">lh-04-questions</guid>
+    <pubDate>Mon, 02 Nov 2026 09:00:00 +0000</pubDate>
+    <itunes:duration>764</itunes:duration>
+    <itunes:episode>22</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+    <title>5.1 Standard provisions and the Utah life clock</title>
+    <description>Entire contract, free look, grace period, reinstatement, incontestability, suicide, misstated age, interest on proceeds, owner&#x27;s rights, assignment and prohibited provisions.</description>
+    <enclosure url="https://mehr30.github.io/utah-exam-audio/lh/lh-05-5.1.mp3" length="4810588" type="audio/mpeg"/>
+    <guid isPermaLink="false">lh-05-5.1</guid>
+    <pubDate>Mon, 02 Nov 2026 10:00:00 +0000</pubDate>
+    <itunes:duration>962</itunes:duration>
+    <itunes:episode>23</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+    <title>5.2 Beneficiaries: who gets paid, and when it gets messy</title>
+    <description>Primary, contingent and tertiary beneficiaries, revocable versus irrevocable, per capita versus per stirpes, minors, class designations, Utah&#x27;s 120-hour rule and spendthrift clauses.</description>
+    <enclosure url="https://mehr30.github.io/utah-exam-audio/lh/lh-05-5.2.mp3" length="3154837" type="audio/mpeg"/>
+    <guid isPermaLink="false">lh-05-5.2</guid>
+    <pubDate>Mon, 02 Nov 2026 11:00:00 +0000</pubDate>
+    <itunes:duration>631</itunes:duration>
+    <itunes:episode>24</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+    <title>5.3 Settlement options: how the death benefit is paid out</title>
+    <description>Lump sum, interest only, fixed period, fixed amount and the four life income choices, plus how installments are taxed.</description>
+    <enclosure url="https://mehr30.github.io/utah-exam-audio/lh/lh-05-5.3.mp3" length="2276558" type="audio/mpeg"/>
+    <guid isPermaLink="false">lh-05-5.3</guid>
+    <pubDate>Mon, 02 Nov 2026 12:00:00 +0000</pubDate>
+    <itunes:duration>455</itunes:duration>
+    <itunes:episode>25</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+    <title>5.4 Nonforfeiture: keeping your cash value when you stop</title>
+    <description>Cash surrender, reduced paid-up and extended term, the usual automatic option, and Utah&#x27;s timing rules for when benefits are owed and how long the owner has to choose.</description>
+    <enclosure url="https://mehr30.github.io/utah-exam-audio/lh/lh-05-5.4.mp3" length="2344357" type="audio/mpeg"/>
+    <guid isPermaLink="false">lh-05-5.4</guid>
+    <pubDate>Mon, 02 Nov 2026 13:00:00 +0000</pubDate>
+    <itunes:duration>469</itunes:duration>
+    <itunes:episode>26</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
 </channel>
 </rss>
