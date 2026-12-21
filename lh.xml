@@ -84,5 +84,75 @@
     <itunes:episode>7</itunes:episode>
     <itunes:episodeType>full</itunes:episodeType>
   </item>
+  <item>
+    <title>3.2 Why people buy life insurance</title>
+    <description>The personal uses of life insurance: income replacement, estate creation, estate conservation, final expenses, cash accumulation and debt payoff.</description>
+    <enclosure url="https://mehr30.github.io/utah-exam-audio/lh/lh-03-3.2.mp3" length="1934293" type="audio/mpeg"/>
+    <guid isPermaLink="false">lh-03-3.2</guid>
+    <pubDate>Sun, 01 Nov 2026 19:00:00 +0000</pubDate>
+    <itunes:duration>387</itunes:duration>
+    <itunes:episode>8</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+    <title>3.3 Life settlements and STOLI under Utah law</title>
+    <description>Selling an existing policy, who the owner, provider and life settlement producer are, what isn&#x27;t a settlement, Utah&#x27;s fifteen-day, two-year and twenty-four-month rules, money handling, and stranger-originated life insurance.</description>
+    <enclosure url="https://mehr30.github.io/utah-exam-audio/lh/lh-03-3.3.mp3" length="3387265" type="audio/mpeg"/>
+    <guid isPermaLink="false">lh-03-3.3</guid>
+    <pubDate>Sun, 01 Nov 2026 20:00:00 +0000</pubDate>
+    <itunes:duration>677</itunes:duration>
+    <itunes:episode>9</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+    <title>3.4 How much life insurance? Two ways to figure it</title>
+    <description>The human life value approach, the needs approach, the dependency and blackout periods, and capital liquidation versus capital retention.</description>
+    <enclosure url="https://mehr30.github.io/utah-exam-audio/lh/lh-03-3.4.mp3" length="2241390" type="audio/mpeg"/>
+    <guid isPermaLink="false">lh-03-3.4</guid>
+    <pubDate>Sun, 01 Nov 2026 21:00:00 +0000</pubDate>
+    <itunes:duration>448</itunes:duration>
+    <itunes:episode>10</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+    <title>3.5 Business uses: key person, buy-sell and executive plans</title>
+    <description>Key person coverage, cross-purchase and entity buy-sell plans and how many policies each needs, executive bonus, split-dollar, deferred compensation, and Utah&#x27;s business insurable interest and consent rule.</description>
+    <enclosure url="https://mehr30.github.io/utah-exam-audio/lh/lh-03-3.5.mp3" length="2659480" type="audio/mpeg"/>
+    <guid isPermaLink="false">lh-03-3.5</guid>
+    <pubDate>Sun, 01 Nov 2026 22:00:00 +0000</pubDate>
+    <itunes:duration>532</itunes:duration>
+    <itunes:episode>11</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+    <title>3.6 Classes of life insurance policies</title>
+    <description>Ordinary, industrial or home service, group and credit life, Utah&#x27;s five-year cash value rule for industrial policies, participating versus nonparticipating, and fixed versus variable.</description>
+    <enclosure url="https://mehr30.github.io/utah-exam-audio/lh/lh-03-3.6.mp3" length="2099059" type="audio/mpeg"/>
+    <guid isPermaLink="false">lh-03-3.6</guid>
+    <pubDate>Sun, 01 Nov 2026 23:00:00 +0000</pubDate>
+    <itunes:duration>420</itunes:duration>
+    <itunes:episode>12</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+    <title>3.7 How life insurance premiums are built</title>
+    <description>Mortality, interest and expense, net versus gross premium, level premiums and the reserve, premium mode, and the personal rating factors.</description>
+    <enclosure url="https://mehr30.github.io/utah-exam-audio/lh/lh-03-3.7.mp3" length="1922782" type="audio/mpeg"/>
+    <guid isPermaLink="false">lh-03-3.7</guid>
+    <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
+    <itunes:duration>384</itunes:duration>
+    <itunes:episode>13</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+    <title>3.8 The producer&#x27;s job: application to delivery</title>
+    <description>Signing and changing the application in Utah, replacement notices and deadlines, the third-party lapse notice, conditional and binding receipts, delivery, and Utah&#x27;s ten- and thirty-day free look.</description>
+    <enclosure url="https://mehr30.github.io/utah-exam-audio/lh/lh-03-3.8.mp3" length="3311788" type="audio/mpeg"/>
+    <guid isPermaLink="false">lh-03-3.8</guid>
+    <pubDate>Mon, 02 Nov 2026 01:00:00 +0000</pubDate>
+    <itunes:duration>662</itunes:duration>
+    <itunes:episode>14</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
 </channel>
 </rss>
