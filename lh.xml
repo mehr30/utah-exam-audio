@@ -154,5 +154,75 @@
     <itunes:episode>14</itunes:episode>
     <itunes:episodeType>full</itunes:episodeType>
   </item>
+  <item>
+    <title>3.9 Underwriting: information, reports and risk classes</title>
+    <description>Where underwriters get their information, the producer as field underwriter, the M-I-B, consumer and investigative reports under the F-C-R-A, risk classes, and Utah&#x27;s misrepresentation rule.</description>
+    <enclosure url="https://mehr30.github.io/utah-exam-audio/lh/lh-03-3.9.mp3" length="2910756" type="audio/mpeg"/>
+    <guid isPermaLink="false">lh-03-3.9</guid>
+    <pubDate>Mon, 02 Nov 2026 02:00:00 +0000</pubDate>
+    <itunes:duration>582</itunes:duration>
+    <itunes:episode>15</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+    <title>3.0 Life Insurance Basics: practice questions</title>
+    <description>All 19 practice questions for this section, with answers explained.</description>
+    <enclosure url="https://mehr30.github.io/utah-exam-audio/lh/lh-03-questions.mp3" length="5266346" type="audio/mpeg"/>
+    <guid isPermaLink="false">lh-03-questions</guid>
+    <pubDate>Mon, 02 Nov 2026 03:00:00 +0000</pubDate>
+    <itunes:duration>1053</itunes:duration>
+    <itunes:episode>16</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+    <title>4.1 Term life: four shapes and two escape hatches</title>
+    <description>Level, decreasing, increasing and annually renewable term, plus renewable, convertible and return-of-premium features.</description>
+    <enclosure url="https://mehr30.github.io/utah-exam-audio/lh/lh-04-4.1.mp3" length="2988870" type="audio/mpeg"/>
+    <guid isPermaLink="false">lh-04-4.1</guid>
+    <pubDate>Mon, 02 Nov 2026 04:00:00 +0000</pubDate>
+    <itunes:duration>598</itunes:duration>
+    <itunes:episode>17</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+    <title>4.2 Whole life: lifetime guarantees and ways to pay</title>
+    <description>Whole life&#x27;s three guarantees, endowment at maturity, Utah&#x27;s cover-page rule, and limited-pay, single-premium, modified, graded and other payment plans.</description>
+    <enclosure url="https://mehr30.github.io/utah-exam-audio/lh/lh-04-4.2.mp3" length="2760872" type="audio/mpeg"/>
+    <guid isPermaLink="false">lh-04-4.2</guid>
+    <pubDate>Mon, 02 Nov 2026 05:00:00 +0000</pubDate>
+    <itunes:duration>552</itunes:duration>
+    <itunes:episode>18</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+    <title>4.3 Universal, variable and indexed life</title>
+    <description>How universal life&#x27;s flexible premium works, death benefit Options A and B, and how variable and indexed products differ on risk and licensing.</description>
+    <enclosure url="https://mehr30.github.io/utah-exam-audio/lh/lh-04-4.3.mp3" length="2974581" type="audio/mpeg"/>
+    <guid isPermaLink="false">lh-04-4.3</guid>
+    <pubDate>Mon, 02 Nov 2026 06:00:00 +0000</pubDate>
+    <itunes:duration>595</itunes:duration>
+    <itunes:episode>19</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+    <title>4.4 Joint, survivorship, family and juvenile policies</title>
+    <description>First-to-die versus second-to-die coverage and Utah&#x27;s survivorship rule, the three family plans, and juvenile, credit, final expense and multiple protection policies.</description>
+    <enclosure url="https://mehr30.github.io/utah-exam-audio/lh/lh-04-4.4.mp3" length="2970154" type="audio/mpeg"/>
+    <guid isPermaLink="false">lh-04-4.4</guid>
+    <pubDate>Mon, 02 Nov 2026 07:00:00 +0000</pubDate>
+    <itunes:duration>594</itunes:duration>
+    <itunes:episode>20</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+    <title>4.5 Group life: eligibility, Utah rules and conversion</title>
+    <description>How group life is issued and underwritten, who can buy it in Utah, contributory versus noncontributory plans, Utah&#x27;s grace, free-look and notice rules, and conversion rights.</description>
+    <enclosure url="https://mehr30.github.io/utah-exam-audio/lh/lh-04-4.5.mp3" length="3324995" type="audio/mpeg"/>
+    <guid isPermaLink="false">lh-04-4.5</guid>
+    <pubDate>Mon, 02 Nov 2026 08:00:00 +0000</pubDate>
+    <itunes:duration>665</itunes:duration>
+    <itunes:episode>21</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
 </channel>
 </rss>
