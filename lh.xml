@@ -14,6 +14,75 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>serial</itunes:type>
   <itunes:block>Yes</itunes:block>
-
+  <item>
+    <title>Start here: how this audio course works</title>
+    <description>Two minutes on getting the most out of the Utah Life and Health audio course.</description>
+    <enclosure url="https://mehr30.github.io/utah-exam-audio/lh/lh-00-start.mp3" length="333979" type="audio/mpeg"/>
+    <guid isPermaLink="false">lh-00-start</guid>
+    <pubDate>Sun, 01 Nov 2026 12:00:00 +0000</pubDate>
+    <itunes:duration>67</itunes:duration>
+    <itunes:episode>1</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+    <title>2.1 Risk, peril, hazard and the ways we handle risk</title>
+    <description>The core vocabulary of insurance: pure and speculative risk, peril versus hazard, the three hazards, the five risk methods, insurable risks, adverse selection, indemnity and reinsurance.</description>
+    <enclosure url="https://mehr30.github.io/utah-exam-audio/lh/lh-02-2.1.mp3" length="3742471" type="audio/mpeg"/>
+    <guid isPermaLink="false">lh-02-2.1</guid>
+    <pubDate>Sun, 01 Nov 2026 13:00:00 +0000</pubDate>
+    <itunes:duration>748</itunes:duration>
+    <itunes:episode>2</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+    <title>2.2 Who insurers are and how life insurance gets sold</title>
+    <description>Stock, mutual and other insurer types, policy dividends, government insurers, domestic, foreign and alien, admitted status, ratings, and the life and health marketing systems.</description>
+    <enclosure url="https://mehr30.github.io/utah-exam-audio/lh/lh-02-2.2.mp3" length="3315513" type="audio/mpeg"/>
+    <guid isPermaLink="false">lh-02-2.2</guid>
+    <pubDate>Sun, 01 Nov 2026 14:00:00 +0000</pubDate>
+    <itunes:duration>663</itunes:duration>
+    <itunes:episode>3</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+    <title>2.3 Producers: who the agent really works for</title>
+    <description>The insurer as principal, notice to the agent, express, implied and apparent authority, fiduciary duties, and Utah&#x27;s rule on a producer&#x27;s sales promises.</description>
+    <enclosure url="https://mehr30.github.io/utah-exam-audio/lh/lh-02-2.3.mp3" length="2998465" type="audio/mpeg"/>
+    <guid isPermaLink="false">lh-02-2.3</guid>
+    <pubDate>Sun, 01 Nov 2026 15:00:00 +0000</pubDate>
+    <itunes:duration>600</itunes:duration>
+    <itunes:episode>4</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+    <title>2.4 The insurance contract and the applicant&#x27;s statements</title>
+    <description>The four elements of a legal contract, who makes the offer, the five special traits of an insurance policy, representations and warranties, waiver and estoppel, and Utah&#x27;s misrepresentation and concealment rules.</description>
+    <enclosure url="https://mehr30.github.io/utah-exam-audio/lh/lh-02-2.4.mp3" length="3581437" type="audio/mpeg"/>
+    <guid isPermaLink="false">lh-02-2.4</guid>
+    <pubDate>Sun, 01 Nov 2026 16:00:00 +0000</pubDate>
+    <itunes:duration>716</itunes:duration>
+    <itunes:episode>5</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+    <title>2.0 General Insurance: practice questions</title>
+    <description>All 12 practice questions for this section, with answers explained.</description>
+    <enclosure url="https://mehr30.github.io/utah-exam-audio/lh/lh-02-questions.mp3" length="3168501" type="audio/mpeg"/>
+    <guid isPermaLink="false">lh-02-questions</guid>
+    <pubDate>Sun, 01 Nov 2026 17:00:00 +0000</pubDate>
+    <itunes:duration>634</itunes:duration>
+    <itunes:episode>6</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+    <title>3.1 Insurable interest: who has it, when, and consent</title>
+    <description>Utah&#x27;s two kinds of insurable interest, when it must exist, the written consent rule and its exceptions, employer-owned coverage, and what happens to a policy issued without insurable interest.</description>
+    <enclosure url="https://mehr30.github.io/utah-exam-audio/lh/lh-03-3.1.mp3" length="3234513" type="audio/mpeg"/>
+    <guid isPermaLink="false">lh-03-3.1</guid>
+    <pubDate>Sun, 01 Nov 2026 18:00:00 +0000</pubDate>
+    <itunes:duration>647</itunes:duration>
+    <itunes:episode>7</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+  </item>
 </channel>
 </rss>
